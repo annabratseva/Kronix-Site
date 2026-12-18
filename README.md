@@ -1,4 +1,4 @@
-## Digital Agency Landing Page (KRONIX)
+## Digital Agency Landing Page (KRONIX) (April 2026)
 
 Figma Link: https://www.figma.com/design/7yMQAlHo0JvSdBtJACTTvk/Digital-Agency-landing-page---Freebie---Community-?t=SmUiyaIngJL6WWpM-0
 
