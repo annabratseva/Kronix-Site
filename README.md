@@ -19,7 +19,7 @@ Link: https://annabratseva.github.io/Kronix-Site/
 
 <div align="center">
 
-# KRO NIX
+# KRONIX
 
 ### CREATIVE DIGITAL AGENCY
 
