@@ -15,3 +15,33 @@ A fully responsive web application with integrated local storage and a user-frie
 
 ## Demo
 Link: https://annabratseva.github.io/Kronix-Site/
+
+
+<div align="center">
+
+# KRO NIX
+
+### CREATIVE DIGITAL AGENCY
+
+<img src="https://cuberto.com/assets/about/screenshot/1.jpg" width="100%" alt="Creative agency workspace">
+
+## Ideas into digital experiences.
+
+### Design. Create. Grow.
+
+A creative digital agency website focused on professional web design, branding and digital solutions that help businesses grow.
+
+<br>
+
+**WEB DESIGN** · **BRANDING** · **DIGITAL SOLUTIONS**
+
+<br>
+
+`HTML5` · `CSS3` · `JavaScript` · `VITE`
+
+<br>
+
+*Photography: [Cuberto](https://cuberto.com/about/)*
+
+</div>
+
